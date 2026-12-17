@@ -345,20 +345,20 @@
                 "textType": "label"
             },
             {
-                "from": "4",
+                "from": "3",
                 "color": "#ffc800",
                 "text": "",
                 "textType": "label"
             },
             {
-                "from": "7",
+                "from": "5",
                 "color": "#ea5353",
                 "text": "",
                 "textType": "label"
             }
         ],
         "min": 0,
-        "max": "25",
+        "max": "6",
         "sizeThickness": 16,
         "sizeGap": 4,
         "sizeKeyThickness": 8,
@@ -400,20 +400,20 @@
                 "textType": "label"
             },
             {
-                "from": "4",
+                "from": "3",
                 "color": "#ffc800",
                 "text": "",
                 "textType": "label"
             },
             {
-                "from": "7",
+                "from": "5",
                 "color": "#ea5353",
                 "text": "",
                 "textType": "label"
             }
         ],
         "min": 0,
-        "max": "25",
+        "max": "6",
         "sizeThickness": 16,
         "sizeGap": 4,
         "sizeKeyThickness": 8,
@@ -455,20 +455,20 @@
                 "textType": "label"
             },
             {
-                "from": "4",
+                "from": "3",
                 "color": "#ffc800",
                 "text": "",
                 "textType": "label"
             },
             {
-                "from": "7",
+                "from": "5",
                 "color": "#ea5353",
                 "text": "",
                 "textType": "label"
             }
         ],
         "min": 0,
-        "max": "25",
+        "max": "6",
         "sizeThickness": 16,
         "sizeGap": 4,
         "sizeKeyThickness": 8,
@@ -510,20 +510,20 @@
                 "textType": "label"
             },
             {
-                "from": "4",
+                "from": "3",
                 "color": "#ffc800",
                 "text": "",
                 "textType": "label"
             },
             {
-                "from": "7",
+                "from": "5",
                 "color": "#ea5353",
                 "text": "",
                 "textType": "label"
             }
         ],
         "min": 0,
-        "max": "25",
+        "max": "6",
         "sizeThickness": 16,
         "sizeGap": 4,
         "sizeKeyThickness": 8,
